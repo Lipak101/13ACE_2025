@@ -1,1 +1,2 @@
 Első sora a fájlnak
+Ez a második sora a fájlnak
